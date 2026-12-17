@@ -1,0 +1,15 @@
+{
+  "id": "vocally",
+  "name": "Vocally",
+  "description": "Live in-composer dictation without the overlay pill, inline Read Aloud on assistant replies, and brand-new chat Voice mode with a button visibility toggle.",
+  "icon": "assets/icon.png",
+  "media": [
+    "assets/hero.png",
+    "assets/read-aloud.png",
+    "assets/voice-mode.png",
+    "assets/settings.png"
+  ],
+  "requirements": {
+    "paseo": ">=0.21.6"
+  }
+}
